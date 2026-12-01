@@ -1,0 +1,9 @@
+{
+  "version_code": 109,
+  "version_name": "0.27.102",
+  "url": "https://github.com/khamidlillah77/fathin-agent/releases/download/v0.27.102/Fathin-v0.27.102.apk",
+  "size": 2216757,
+  "sha256": "A90E6A3BEA71030E958EF90F6DD29DE0E4037003641E0297EFF99B3F5D04BDFE",
+  "notes": "Fitur baru: Cek pembaruan (menu Ruang kerja, unduh direct link lewat browser, instal tetap manual dari luar). Rilis 1 fitur: AGENTS.md rules, memory bank catatan-proyek.md, statistik pemakaian token di bawah chat.",
+  "mandatory": false
+}
