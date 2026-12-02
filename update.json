@@ -1,8 +1,8 @@
 {
-  "version_code": 110,
-  "version_name": "0.27.103",
-  "url": "https://github.com/khamidlillah77/fathin-agent/releases/download/v0.27.103/Fathin-v0.27.103.apk",
-  "size": 2224567,
-  "sha256": "694C9A1CF75E5B0EBD633D46AB40BCE21720CCC3D61D5F8BD32BAC9953B3A88F",
-  "notes": "Rilis 2: Checkpoint berkas (pulihkan otomatis sebelum tool mengubah berkas) + izin per-tool (web, Git, SSH, toolchain, tulis file) yang bisa disetel Selalu izinkan di Pengaturan. Cek pembaruan tetap unduh manual lewat browser."
+  "version_code": 111,
+  "version_name": "0.27.104",
+  "url": "https://github.com/khamidlillah77/fathin-agent/releases/download/v0.27.104/Fathin-v0.27.104.apk",
+  "size": 2227585,
+  "sha256": "48236E1869637D0C10D39DB44E798227CA33CC78A1E47FF92D60F12D0A8EB934",
+  "notes": "Rilis 3: @-mentions berkas (tombol @ di composer), custom commands (.fathin/commands/nama.md dipanggil /nama), dan mode plan (rencana saja, tanpa eksekusi). Cek pembaruan tetap unduh manual lewat browser."
 }
