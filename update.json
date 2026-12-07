@@ -1,8 +1,8 @@
 {
-  "version_code": 112,
-  "version_name": "0.27.105",
-  "url": "https://github.com/khamidlillah77/fathin-agent/releases/download/v0.27.105/Fathin-v0.27.105.apk",
-  "size": 2230826,
-  "sha256": "2D33E9CCB122CD11E14F55E025C9C868CCDB7B9D775E0DCE8EEB893F30688470",
-  "notes": "Rilis 4: mode kustom (.fathin/modes/nama.md, pilih lewat tombol Mode) + subtask-tulis (worker paralel menulis terkurung di subtasks/, dengan persetujuan). Cek pembaruan tetap unduh manual lewat browser."
+  "version_code": 113,
+  "version_name": "0.27.106",
+  "url": "https://github.com/khamidlillah77/fathin-agent/releases/download/v0.27.106/Fathin-v0.27.106.apk",
+  "size": 2231935,
+  "sha256": "0061756F570C2F29CDDEAF16051F0238E021CEABC5C7703D62CFEE2C1E65887A",
+  "notes": "Perbaikan composer 2 baris agar pemilih model selalu terlihat & mudah diketuk; tambah 6 mode kerja bawaan (Normal, Plan, Ask, Code, Debug, Review) + mode kustom."
 }
