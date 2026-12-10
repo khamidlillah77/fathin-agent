@@ -1,8 +1,8 @@
 {
-  "version_code": 113,
-  "version_name": "0.27.106",
-  "url": "https://github.com/khamidlillah77/fathin-agent/releases/download/v0.27.106/Fathin-v0.27.106.apk",
-  "size": 2231935,
-  "sha256": "0061756F570C2F29CDDEAF16051F0238E021CEABC5C7703D62CFEE2C1E65887A",
-  "notes": "Perbaikan composer 2 baris agar pemilih model selalu terlihat & mudah diketuk; tambah 6 mode kerja bawaan (Normal, Plan, Ask, Code, Debug, Review) + mode kustom."
+  "version_code": 114,
+  "version_name": "0.27.107",
+  "url": "https://github.com/khamidlillah77/fathin-agent/releases/download/v0.27.107/Fathin-v0.27.107.apk",
+  "size": 2232708,
+  "sha256": "9F62F1D17A48B84A324C6A25A5C4F4F91351019B350F9ED994CAC15E01A2787F",
+  "notes": "Hemat token drastis: policy dokumen hanya dikirim saat tugas dokumen, hasil tool lama dipangkas, toolAudit dibersihkan setelah tugas selesai, dan perbaikan injeksi policy Mode."
 }
